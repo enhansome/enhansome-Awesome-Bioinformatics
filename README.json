@@ -19,7 +19,7 @@
             "open_issues": 631,
             "owner": "biopython",
             "repo": "biopython",
-            "stars": 5281,
+            "stars": 5282,
             "topics": [
               "bioinformatics",
               "biopython",
@@ -181,7 +181,7 @@
             "open_issues": 64,
             "owner": "bioperl",
             "repo": "bioperl-live",
-            "stars": 324,
+            "stars": 325,
             "topics": [
               "bioinformatics",
               "bioperl",
@@ -331,7 +331,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-09T23:53:23Z",
-                "open_issues": 64,
+                "open_issues": 67,
                 "owner": "wireservice",
                 "repo": "csvkit",
                 "stars": 6421,
@@ -527,7 +527,7 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-10-18T02:43:16Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "Rbfinch",
                 "repo": "grepq",
                 "stars": 60,
@@ -641,11 +641,11 @@
                 "id": 9052236,
                 "language": "Groovy",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T20:08:48Z",
+                "last_commit": "2026-11-29T04:37:07Z",
                 "open_issues": 439,
                 "owner": "nextflow-io",
                 "repo": "nextflow",
-                "stars": 3536,
+                "stars": 3537,
                 "topics": [
                   "aws",
                   "bioinformatics",
@@ -932,7 +932,7 @@
                 "open_issues": 33,
                 "owner": "pditommaso",
                 "repo": "awesome-pipeline",
-                "stars": 6635,
+                "stars": 6636,
                 "topics": [
                   "awesome-list",
                   "workflow"
@@ -1746,7 +1746,7 @@
                 "open_issues": 4,
                 "owner": "google",
                 "repo": "deepvariant",
-                "stars": 3838,
+                "stars": 3839,
                 "topics": [
                   "bioinformatics",
                   "deep-learning",
@@ -2560,10 +2560,10 @@
                     "language": "Python",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-11-27T15:39:11Z",
-                    "open_issues": 514,
+                    "open_issues": 515,
                     "owner": "scverse",
                     "repo": "scanpy",
-                    "stars": 2625,
+                    "stars": 2626,
                     "topics": [
                       "anndata",
                       "bioinformatics",
@@ -2647,8 +2647,8 @@
                     "id": 40605275,
                     "language": "Cython",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T05:16:13Z",
-                    "open_issues": 53,
+                    "last_commit": "2026-11-29T20:11:47Z",
+                    "open_issues": 52,
                     "owner": "brentp",
                     "repo": "cyvcf2",
                     "stars": 451,
@@ -2781,8 +2781,8 @@
                 "id": 97612481,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-05-19T22:40:40Z",
-                "open_issues": 84,
+                "last_commit": "2026-11-29T15:04:00Z",
+                "open_issues": 83,
                 "owner": "lh3",
                 "repo": "minimap2",
                 "stars": 2273,
@@ -3375,7 +3375,7 @@
                 "open_issues": 2,
                 "owner": "ossu",
                 "repo": "bioinformatics",
-                "stars": 7135,
+                "stars": 7136,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:24:02.408Z"
@@ -3557,7 +3557,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:22:25.581Z",
+    "last_updated": "2026-11-29T22:27:44.864Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Bioinformatics libraries and software.",
@@ -3566,10 +3566,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-09-27T21:38:10Z",
-      "open_issues": 63,
+      "open_issues": 64,
       "owner": "danielecook",
       "repo": "Awesome-Bioinformatics",
-      "stars": 4381,
+      "stars": 4383,
       "topics": [
         "awesome",
         "awesome-list",
